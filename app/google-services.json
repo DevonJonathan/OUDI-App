@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "366382921704",
+    "project_id": "oudi-8baa4",
+    "storage_bucket": "oudi-8baa4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:366382921704:android:f6e4a6a03872d93854165d",
+        "android_client_info": {
+          "package_name": "com.example.oudi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBP0y8W1xTIAWCufni1_ql3fV9CXICA8-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
